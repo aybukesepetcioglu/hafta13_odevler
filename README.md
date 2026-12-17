@@ -1,0 +1,1 @@
+# hafta13_odevler
